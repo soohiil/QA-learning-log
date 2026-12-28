@@ -28,4 +28,10 @@ My journey to a QA automation engineer
 - getByRole('button', { name: 'Login' })
   getByLabel('Username')
 - What I'll do next: Write everything down on a blank page from my memory. Review and lock in everything learnt so   far.
-  
+
+  ## 2026-12-27
+  - Wrote 7 testing principles and 7 testing activities and their work-products from memory and did an ai generated quiz on ISTQB chapter 1 and my playwright testing knowledge
+  - learned: debugging is 3 step process: defect reproduction , defect analysis and fixing , First two are not needed in case of static testing
+ - Age 65 catches > written instead of >= in case of requirement age 65 and over
+  - Got wrong: mixed up testing activities work-products and missed some especially for test monitoring and control, test analysis, test design and test implementation
+  - Next: rewriting principles, test activity work products, testing objectives, testing in context all from memory and getting it all right. Rewriting a login test without opening the last file- will try to add a new test for fun. Start ISTQB chapter 2
